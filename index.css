@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
+  body {
+    @apply font-sans bg-white text-maekit-dark tracking-tight;
+    letter-spacing: -0.01em;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-extrabold;
+    letter-spacing: -0.04em;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .drop-cap::first-letter {
+    float: left;
+    font-weight: 800;
+    font-size: 5rem;
+    line-height: 1;
+    padding-right: 0.75rem;
+    color: #8B5CF6; 
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+
+  .mitai-shadow {
+    box-shadow: 0 20px 50px -12px rgba(139, 92, 246, 0.2);
+  }
+
+  @keyframes floating {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-20px); }
+  }
+}
